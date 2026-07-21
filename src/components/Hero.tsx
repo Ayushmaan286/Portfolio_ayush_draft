@@ -1,18 +1,14 @@
-"use client";
-
-import { useEffect, useRef } from "react";
-import dynamic from "next/dynamic";
+import { lazy, Suspense, useEffect, useRef } from "react";
 import { motion } from "framer-motion";
 import { ArrowDown, Download } from "lucide-react";
 import gsap from "gsap";
 import { profile, stats } from "@/data/portfolio";
 
-const Hero3D = dynamic(() => import("./Hero3D"), {
-  ssr: false,
-  loading: () => (
-    <div className="absolute inset-0 -z-10 bg-gradient-to-br from-blue-600/10 via-transparent to-lime-500/5" />
-  ),
-});
+const Hero3D = lazy(() => import("./Hero3D"));
+
+const hero3DFallback = (
+  <div className="absolute inset-0 -z-10 bg-gradient-to-br from-blue-600/10 via-transparent to-lime-500/5" />
+);
 
 export default function Hero() {
   const titleRef = useRef<HTMLHeadingElement>(null);
@@ -43,7 +39,9 @@ export default function Hero() {
       className="relative flex min-h-screen flex-col items-center justify-center overflow-hidden px-6 pt-20"
     >
       <div className="grid-bg absolute inset-0 opacity-40" />
-      <Hero3D />
+      <Suspense fallback={hero3DFallback}>
+        <Hero3D />
+      </Suspense>
 
       {/* Gradient orbs */}
       <div

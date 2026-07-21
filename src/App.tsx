@@ -12,7 +12,7 @@ import Footer from "@/components/Footer";
 import ScanLines from "@/components/ScanLines";
 import MarqueeStrip from "@/components/MarqueeStrip";
 
-export default function Home() {
+export default function App() {
   return (
     <>
       <CustomCursor />

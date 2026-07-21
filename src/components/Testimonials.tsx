@@ -1,5 +1,3 @@
-"use client";
-
 import { useEffect, useRef } from "react";
 import { Quote } from "lucide-react";
 import gsap from "gsap";

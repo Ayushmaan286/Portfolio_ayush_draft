@@ -1,5 +1,3 @@
-"use client";
-
 import { useEffect, useRef } from "react";
 import { GraduationCap, Award } from "lucide-react";
 import gsap from "gsap";

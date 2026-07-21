@@ -1,5 +1,3 @@
-"use client";
-
 import { topSkills } from "@/data/portfolio";
 
 const items = [

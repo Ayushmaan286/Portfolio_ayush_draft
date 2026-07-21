@@ -1,5 +1,3 @@
-"use client";
-
 import { useEffect, useRef, useState } from "react";
 import { motion } from "framer-motion";
 import { Mail, Linkedin, Github, Send, MapPin } from "lucide-react";

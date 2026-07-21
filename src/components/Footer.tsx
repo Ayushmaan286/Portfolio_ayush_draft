@@ -1,5 +1,3 @@
-"use client";
-
 import { profile } from "@/data/portfolio";
 
 export default function Footer() {
@@ -10,7 +8,7 @@ export default function Footer() {
       <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-6 md:flex-row">
         <p className="text-sm text-zinc-500">
           <span className="gradient-text font-bold">{profile.firstName}</span>
-          {" · "}Built with Next.js & Three.js
+          {" · "}Built with React & Three.js
         </p>
         <p className="font-mono text-xs text-zinc-600">
           © {year} {profile.name}. All rights reserved.
